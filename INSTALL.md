@@ -4,7 +4,7 @@ Agent Bar is a small app that sits in the menu bar at the top of the screen. It 
 
 ## Steps
 
-1. Open `build/AgentBar.dmg` (double-click it in Finder).
+1. Download `AgentBar.dmg` from https://github.com/akhmedov777/agent-bar/releases/latest and double-click it.
 2. Drag **Agent Bar** onto the **Applications** folder in the window that opens.
 3. Open **Applications** and double-click **Agent Bar**.
 4. If the Mac says it "cannot verify" the app:
